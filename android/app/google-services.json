@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "18926936574",
+    "project_id": "swatchai-b2159",
+    "storage_bucket": "swatchai-b2159.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18926936574:android:fc31f3f7de54be2ab1a0af",
+        "android_client_info": {
+          "package_name": "com.example.eco_snap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjOFW1v5JNWwa0DpYfsLef51BUdpsziHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18926936574:android:00d434642f0c214fb1a0af",
+        "android_client_info": {
+          "package_name": "com.smartwaste.swatchai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjOFW1v5JNWwa0DpYfsLef51BUdpsziHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
